@@ -7,7 +7,7 @@ DB_CONFIG = {
     "password": "",
     "database": "students",
 }
-TABLE = "names"  # change this if your table has another name
+TABLE = "list"  # change this if your table has another name
 
 DatabaseError = mysql.connector.Error
 
